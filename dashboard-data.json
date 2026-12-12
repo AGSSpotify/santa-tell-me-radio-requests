@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-11T04:28:56.675Z",
+  "updatedAt": "2026-12-12T04:18:36.209Z",
   "radio": {
     "value": "Below Top 100",
     "note": "Not listed in Kworb’s latest Billboard Radio Songs estimates."
   },
   "spotifyUS": {
     "value": "#1",
-    "note": "Listed on Kworb's latest U.S. weekly Spotify chart with 10,284,406 streams."
+    "note": "Listed on Kworb's latest U.S. weekly Spotify chart with 12,506,572 streams."
   },
   "spotifyDaily": {
-    "value": "4,016,787",
-    "note": "Global Spotify streams reported by Kworb for 2026/12/10."
+    "value": "4,093,712",
+    "note": "Global Spotify streams reported by Kworb for 2026/12/11."
   },
   "forecast": {
     "value": "Chart momentum active",
